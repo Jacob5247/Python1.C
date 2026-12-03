@@ -1,6 +1,6 @@
 # Generátor malé násobilky
 
-## User Guide (Návod pro uživatele)
+## Návod pro uživatele
 1. Spusťte program v terminálu příkazem `python main.py`.
 2. Zadejte libovolné celé číslo a stiskněte Enter.
 3. Program vypíše násobilku od 1 do 10.
