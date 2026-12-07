@@ -1,4 +1,4 @@
-    # Moje experimenty s Python
+# Moje experimenty s Python
     
 Repozitář  -  Git - GitHub - help
 git status
